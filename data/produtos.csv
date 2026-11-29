@@ -1,0 +1,105 @@
+produto_id,produto,categoria,preco,custo
+P001,Cafés 01,Cafés e chás,43.01,21.66
+P002,Cafés 02,Cafés e chás,47.58,33.26
+P003,Cafés 03,Cafés e chás,20.91,10.35
+P004,Cafés 04,Cafés e chás,24.28,14.5
+P005,Cafés 05,Cafés e chás,21.9,12.95
+P006,Cafés 06,Cafés e chás,35.21,24.43
+P007,Cafés 07,Cafés e chás,40.08,21.3
+P008,Cafés 08,Cafés e chás,34.38,17.86
+P009,Cafés 09,Cafés e chás,25.89,13.43
+P010,Cafés 10,Cafés e chás,27.93,14.44
+P011,Cafés 11,Cafés e chás,35.29,18.21
+P012,Cafés 12,Cafés e chás,36.03,20.43
+P013,Cafés 13,Cafés e chás,51.23,24.07
+P014,Cafés 14,Cafés e chás,24.84,16.8
+P015,Grãos 01,Grãos e cereais,16.18,10.65
+P016,Grãos 02,Grãos e cereais,23.0,11.66
+P017,Grãos 03,Grãos e cereais,23.31,12.45
+P018,Grãos 04,Grãos e cereais,14.07,7.22
+P019,Grãos 05,Grãos e cereais,15.34,8.54
+P020,Grãos 06,Grãos e cereais,19.11,11.4
+P021,Grãos 07,Grãos e cereais,16.88,11.58
+P022,Grãos 08,Grãos e cereais,15.17,8.79
+P023,Grãos 09,Grãos e cereais,8.93,4.56
+P024,Grãos 10,Grãos e cereais,8.17,4.33
+P025,Grãos 11,Grãos e cereais,26.9,12.2
+P026,Grãos 12,Grãos e cereais,18.05,10.78
+P027,Grãos 13,Grãos e cereais,25.64,13.97
+P028,Grãos 14,Grãos e cereais,20.45,10.54
+P029,Grãos 15,Grãos e cereais,10.97,6.86
+P030,Grãos 16,Grãos e cereais,14.15,7.14
+P031,Grãos 17,Grãos e cereais,20.08,10.02
+P032,Grãos 18,Grãos e cereais,14.16,9.8
+P033,Grãos 19,Grãos e cereais,9.94,6.01
+P034,Grãos 20,Grãos e cereais,16.31,8.19
+P035,Grãos 21,Grãos e cereais,21.49,12.39
+P036,Grãos 22,Grãos e cereais,28.17,14.41
+P037,Castanhas 01,Castanhas e snacks,14.49,7.91
+P038,Castanhas 02,Castanhas e snacks,18.37,12.15
+P039,Castanhas 03,Castanhas e snacks,32.18,21.76
+P040,Castanhas 04,Castanhas e snacks,14.86,9.07
+P041,Castanhas 05,Castanhas e snacks,38.0,18.3
+P042,Castanhas 06,Castanhas e snacks,42.64,25.19
+P043,Castanhas 07,Castanhas e snacks,24.83,13.6
+P044,Castanhas 08,Castanhas e snacks,30.73,14.23
+P045,Castanhas 09,Castanhas e snacks,19.06,10.34
+P046,Castanhas 10,Castanhas e snacks,41.73,21.19
+P047,Castanhas 11,Castanhas e snacks,14.69,6.88
+P048,Castanhas 12,Castanhas e snacks,17.7,12.16
+P049,Castanhas 13,Castanhas e snacks,14.93,9.63
+P050,Castanhas 14,Castanhas e snacks,33.24,17.56
+P051,Castanhas 15,Castanhas e snacks,17.89,10.56
+P052,Castanhas 16,Castanhas e snacks,39.02,25.51
+P053,Castanhas 17,Castanhas e snacks,44.09,29.09
+P054,Castanhas 18,Castanhas e snacks,41.12,19.4
+P055,Mel 01,Mel e geleias,37.69,18.66
+P056,Mel 02,Mel e geleias,24.75,15.58
+P057,Mel 03,Mel e geleias,28.31,18.0
+P058,Mel 04,Mel e geleias,15.53,10.47
+P059,Mel 05,Mel e geleias,36.92,21.13
+P060,Mel 06,Mel e geleias,18.34,11.63
+P061,Mel 07,Mel e geleias,35.85,17.73
+P062,Mel 08,Mel e geleias,31.87,18.45
+P063,Mel 09,Mel e geleias,15.96,8.31
+P064,Mel 10,Mel e geleias,24.36,15.66
+P065,Queijos 01,Queijos e frios,69.13,48.17
+P066,Queijos 02,Queijos e frios,77.18,38.51
+P067,Queijos 03,Queijos e frios,62.29,43.08
+P068,Queijos 04,Queijos e frios,55.22,36.79
+P069,Queijos 05,Queijos e frios,73.09,33.97
+P070,Queijos 06,Queijos e frios,69.09,40.76
+P071,Queijos 07,Queijos e frios,44.07,20.2
+P072,Queijos 08,Queijos e frios,59.57,28.61
+P073,Queijos 09,Queijos e frios,65.32,45.11
+P074,Queijos 10,Queijos e frios,55.42,33.95
+P075,Queijos 11,Queijos e frios,53.4,29.95
+P076,Queijos 12,Queijos e frios,59.32,36.4
+P077,Bebidas 01,Bebidas naturais,9.52,4.82
+P078,Bebidas 02,Bebidas naturais,21.01,12.85
+P079,Bebidas 03,Bebidas naturais,11.64,7.28
+P080,Bebidas 04,Bebidas naturais,18.25,12.49
+P081,Bebidas 05,Bebidas naturais,14.33,7.67
+P082,Bebidas 06,Bebidas naturais,9.18,4.27
+P083,Bebidas 07,Bebidas naturais,12.09,6.19
+P084,Bebidas 08,Bebidas naturais,9.08,4.39
+P085,Bebidas 09,Bebidas naturais,19.5,9.37
+P086,Bebidas 10,Bebidas naturais,20.9,13.98
+P087,Bebidas 11,Bebidas naturais,9.12,5.73
+P088,Bebidas 12,Bebidas naturais,15.1,9.53
+P089,Bebidas 13,Bebidas naturais,13.29,8.33
+P090,Bebidas 14,Bebidas naturais,16.14,9.16
+P091,Suplementos 01,Suplementos,40.78,26.66
+P092,Suplementos 02,Suplementos,103.03,53.41
+P093,Suplementos 03,Suplementos,43.47,24.83
+P094,Suplementos 04,Suplementos,69.32,35.91
+P095,Suplementos 05,Suplementos,49.98,24.06
+P096,Suplementos 06,Suplementos,74.33,51.46
+P097,Suplementos 07,Suplementos,83.74,52.12
+P098,Suplementos 08,Suplementos,117.61,73.48
+P099,Utensílios 01,Utensílios,75.74,39.0
+P100,Utensílios 02,Utensílios,77.9,52.62
+P101,Utensílios 03,Utensílios,60.23,40.58
+P102,Utensílios 04,Utensílios,44.55,24.83
+P103,Utensílios 05,Utensílios,67.43,37.97
+P104,Utensílios 06,Utensílios,36.53,21.1

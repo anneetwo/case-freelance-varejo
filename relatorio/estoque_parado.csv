@@ -1,0 +1,34 @@
+produto,categoria,estoque_atual,venda_dia,dias_cobertura
+Cafés 05,Cafés e chás,54,0.0,1215.0
+Utensílios 02,Utensílios,188,0.2,890.5
+Cafés 10,Cafés e chás,48,0.1,864.0
+Grãos 09,Grãos e cereais,144,0.2,762.4
+Grãos 12,Grãos e cereais,193,0.3,755.2
+Suplementos 08,Suplementos,25,0.0,750.0
+Suplementos 07,Suplementos,165,0.2,675.0
+Castanhas 08,Castanhas e snacks,175,0.3,656.2
+Mel 07,Mel e geleias,114,0.2,603.5
+Grãos 07,Grãos e cereais,26,0.1,468.0
+Suplementos 03,Suplementos,57,0.1,466.4
+Grãos 01,Grãos e cereais,199,0.5,389.3
+Castanhas 13,Castanhas e snacks,36,0.1,360.0
+Queijos 09,Queijos e frios,53,0.2,298.1
+Bebidas 03,Bebidas naturais,59,0.2,295.0
+Bebidas 14,Bebidas naturais,59,0.2,295.0
+Cafés 13,Cafés e chás,50,0.2,281.2
+Utensílios 03,Utensílios,106,0.4,280.6
+Utensílios 04,Utensílios,28,0.1,252.0
+Bebidas 08,Bebidas naturais,48,0.2,227.4
+Castanhas 09,Castanhas e snacks,108,0.5,220.9
+Cafés 02,Cafés e chás,49,0.2,210.0
+Grãos 11,Grãos e cereais,51,0.3,199.6
+Cafés 07,Cafés e chás,10,0.1,180.0
+Mel 01,Mel e geleias,46,0.3,165.6
+Bebidas 01,Bebidas naturais,190,1.2,159.8
+Suplementos 01,Suplementos,43,0.3,154.8
+Cafés 03,Cafés e chás,55,0.4,145.6
+Bebidas 10,Bebidas naturais,57,0.4,142.5
+Bebidas 09,Bebidas naturais,42,0.3,140.0
+Suplementos 04,Suplementos,54,0.4,138.9
+Bebidas 13,Bebidas naturais,24,0.2,135.0
+Mel 02,Mel e geleias,13,0.1,130.0

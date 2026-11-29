@@ -1,0 +1,25 @@
+# Indicadores calculados
+
+- **receita_2023**: 1328040.23
+- **pedidos_2023**: 10997
+- **ticket_2023**: 120.76
+- **receita_2024**: 1504395.12
+- **pedidos_2024**: 12548
+- **ticket_2024**: 119.89
+- **crescimento**: 13.28
+- **margem_bruta**: 42.5
+- **dez_vs_media**: 48.14
+- **jan_vs_media**: -25.83
+- **abc**: {'A': 22, 'B': 36, 'C': 46}
+- **pct_produtos_A**: 21.15
+- **sabado_vs_domingo**: 2.38
+- **melhor_dia**: Sáb
+- **pior_dia**: Dom
+- **pct_pedidos_14_18**: 52.11
+- **pct_pedidos_identificados**: 62.23
+- **clientes**: 1568
+- **top20_pct_receita_identificada**: 71.24
+- **pct_clientes_1_compra**: 17.54
+- **canais**: {'Loja': {'sum': 1718500.24, 'mean': 107.5, 'count': 15986}, 'WhatsApp': {'sum': 888861.09, 'mean': 186.11, 'count': 4776}, 'iFood': {'sum': 225074.02, 'mean': 80.87, 'count': 2783}}
+- **produtos_parados**: 33
+- **capital_parado**: 53528.03
